@@ -13,34 +13,6 @@ export class ProyectoService {
 
   private readonly proyectos = signal<Proyecto[]>([
     {
-      titulo: 'Plataforma de Expediciones Turísticas',
-      descripcion: 'Plataforma web de reservas para expediciones turísticas que permite a los usuarios explorar viajes, visualizar itinerarios y elegir fechas disponibles. Resuelve problemas comunes en la gestión de turismo como la falta de control de cupos y la sobreventa',
-      slug: 'plataforma-expediciones',
-      linkGithub: 'https://github.com/LeandroPacsiM/Herramientas-Seccion-Grupo-06-API/tree/feature/leandro-pacsi',
-      linkDemo: 'https://herramientas-seccion-grupo-06.vercel.app/',
-      tecnologias: [
-        { nombre: 'Spring Boot', color: '#6DB33F' },
-        { nombre: 'Spring Security', color: '#6DB33F' },
-        { nombre: 'React', color: '#61DBFB' },
-        { nombre: 'PostgreSQL', color: '#336791' },
-        { nombre: 'Supabase', color: '#3ECF8E' },
-        { nombre: 'Stripe', color: '#635BFF' },
-        { nombre: 'Render', color: '#46E3B7' },
-        { nombre: 'Vercel', color: '#AAAAAA' },
-        { nombre: 'CI/CD', color: '#22C55E' }
-      ],
-      capturas: [
-        { url: this.img('/screenshots/PaginaPrincipal.png'), descripcion: 'Página principal con hero y navegación del sistema' },
-        { url: this.img('/screenshots/IniciarSesion.png'), descripcion: 'Formulario de inicio de sesión con autenticación de usuarios' },
-        { url: this.img('/screenshots/Expediciones.png'), descripcion: 'Listado de expediciones turísticas disponibles para reservar' },
-        { url: this.img('/screenshots/CatalogoDeExpediciones.png'), descripcion: 'Catálogo completo de expediciones con filtros de búsqueda' },
-        { url: this.img('/screenshots/CrearExpedicion.png'), descripcion: 'Formulario para la creación de nuevas expediciones' },
-        { url: this.img('/screenshots/DashboardAdmin.png'), descripcion: 'Dashboard de administración con métricas del sistema' },
-        { url: this.img('/screenshots/DetallesDeExpedicionYCompraDeExpedicion.png'), descripcion: 'Detalle de expedición y flujo completo de compra' },
-        { url: this.img('/screenshots/MisReservas.png'), descripcion: 'Panel de reservas del usuario con estado de cada una' }
-      ]
-    },
-    {
       titulo: 'Shopify Backend · Plataforma multitienda',
       descripcion: 'Proyecto académico de comercio electrónico inspirado en Shopify. Cada tienda administra su catálogo y sus pedidos desde un panel propio y ofrece una vitrina y un checkout con Stripe en modo de prueba.',
       slug: 'shopify-backend',
@@ -78,6 +50,34 @@ export class ProyectoService {
       capturas: [
         { url: this.img('/screenshots/constructor-catalogo.svg'), descripcion: 'Maqueta del catálogo y de la confirmación de un pedido con su código de recojo.' },
         { url: this.img('/screenshots/constructor-staff.svg'), descripcion: 'Maqueta de las vistas de caja y recojos que utiliza el personal de tienda.' }
+      ]
+    },
+    {
+      titulo: 'Plataforma de Expediciones Turísticas',
+      descripcion: 'Plataforma web de reservas para expediciones turísticas que permite a los usuarios explorar viajes, visualizar itinerarios y elegir fechas disponibles. Resuelve problemas comunes en la gestión de turismo como la falta de control de cupos y la sobreventa',
+      slug: 'plataforma-expediciones',
+      linkGithub: 'https://github.com/LeandroPacsiM/Herramientas-Seccion-Grupo-06-API/tree/feature/leandro-pacsi',
+      linkDemo: 'https://herramientas-seccion-grupo-06.vercel.app/',
+      tecnologias: [
+        { nombre: 'Spring Boot', color: '#6DB33F' },
+        { nombre: 'Spring Security', color: '#6DB33F' },
+        { nombre: 'React', color: '#61DBFB' },
+        { nombre: 'PostgreSQL', color: '#336791' },
+        { nombre: 'Supabase', color: '#3ECF8E' },
+        { nombre: 'Stripe', color: '#635BFF' },
+        { nombre: 'Render', color: '#46E3B7' },
+        { nombre: 'Vercel', color: '#AAAAAA' },
+        { nombre: 'CI/CD', color: '#22C55E' }
+      ],
+      capturas: [
+        { url: this.img('/screenshots/PaginaPrincipal.png'), descripcion: 'Página principal con hero y navegación del sistema' },
+        { url: this.img('/screenshots/IniciarSesion.png'), descripcion: 'Formulario de inicio de sesión con autenticación de usuarios' },
+        { url: this.img('/screenshots/Expediciones.png'), descripcion: 'Listado de expediciones turísticas disponibles para reservar' },
+        { url: this.img('/screenshots/CatalogoDeExpediciones.png'), descripcion: 'Catálogo completo de expediciones con filtros de búsqueda' },
+        { url: this.img('/screenshots/CrearExpedicion.png'), descripcion: 'Formulario para la creación de nuevas expediciones' },
+        { url: this.img('/screenshots/DashboardAdmin.png'), descripcion: 'Dashboard de administración con métricas del sistema' },
+        { url: this.img('/screenshots/DetallesDeExpedicionYCompraDeExpedicion.png'), descripcion: 'Detalle de expedición y flujo completo de compra' },
+        { url: this.img('/screenshots/MisReservas.png'), descripcion: 'Panel de reservas del usuario con estado de cada una' }
       ]
     }
   ]);
