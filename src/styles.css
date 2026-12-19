@@ -1,4 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: dark;
+  --canvas: #111210;
+  --surface: #191b17;
+  --line: #373b32;
+  --ink: #f3f3e9;
+  --muted: #b4b8ac;
+  --accent: #dcfa79;
+  --mono: 'DM Mono', ui-monospace, monospace;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --page: 1240px;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -7,9 +21,11 @@
 
 html, body {
   min-height: 100vh;
-  background-color: #0A0A0A;
-  color: #CCD6F6;
+  background-color: var(--canvas);
+  color: var(--ink);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.6;
-  scroll-behavior: smooth;
 }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: var(--accent); color: var(--canvas); }

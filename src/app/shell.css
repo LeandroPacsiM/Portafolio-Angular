@@ -1,0 +1,41 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--line);
+}
+
+nav, footer {
+  max-width: var(--page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+nav { min-height: 74px; position: relative; }
+nav ul, .footer-links { display: flex; align-items: center; gap: clamp(0.8rem, 3vw, 2rem); list-style: none; }
+nav a, footer a { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 44px; color: var(--muted); font-size: 0.875rem; text-decoration: none; }
+nav a:hover, footer a:hover { color: var(--accent); }
+.logo { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.logo-mark { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 8px; color: var(--accent); font: 500 0.95rem var(--mono); }
+.nav-contact { padding-inline: 0.85rem; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); }
+.nav-contact span { color: var(--accent); }
+.hamburger { display: none; }
+footer { border-top: 1px solid var(--line); padding-block: 1.25rem; font-size: 0.875rem; color: var(--muted); flex-wrap: wrap; }
+
+@media (max-width: 620px) {
+  nav { min-height: 64px; }
+  .hamburger { display: grid; place-content: center; gap: 4px; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); cursor: pointer; }
+  .hamburger span { display: block; width: 18px; height: 2px; background: var(--ink); }
+  .hamburger.active span:nth-child(2) { visibility: hidden; }
+  .hamburger.active span:first-child { transform: translateY(6px) rotate(45deg); }
+  .hamburger.active span:last-child { transform: translateY(-6px) rotate(-45deg); }
+  nav ul { display: none; position: absolute; top: 100%; inset-inline: var(--gutter); padding: 0.75rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+  nav ul.active { display: grid; gap: 0.25rem; }
+  nav ul a { width: 100%; padding-inline: 0.85rem; }
+  footer { gap: 0.5rem; }
+}

@@ -5,25 +5,21 @@ import { RouterOutlet, RouterLink } from '@angular/router';
   selector: 'app-root',
   imports: [RouterOutlet, RouterLink],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './shell.css'
 })
 
 
 export class App {
   protected readonly isMenuOpen = signal(false);
+  protected readonly year = new Date().getFullYear();
 
   toggleMenu() {
     this.isMenuOpen.update(v => !v);
-    if (this.isMenuOpen()) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'auto';
-    }
   }
 
-  closeMenu() {
+  closeMenu(trigger?: HTMLButtonElement) {
     this.isMenuOpen.set(false);
-    document.body.style.overflow = 'auto';
+    trigger?.focus();
   }
 
   protected readonly sobreMi = signal({

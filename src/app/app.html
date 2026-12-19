@@ -1,15 +1,15 @@
 <header>
-  <nav>
-    <div class="logo" [routerLink]="['/']" style="cursor: pointer;">LP</div>
-    <div class="hamburger" [class.active]="isMenuOpen()" (click)="toggleMenu()">
+  <nav aria-label="Navegación principal" (keydown.escape)="isMenuOpen() && closeMenu(menuButton)">
+    <a class="logo" [routerLink]="['/']" (click)="closeMenu()"><span class="logo-mark" aria-hidden="true">LP.</span> {{ sobreMi().nombre }}</a>
+    <button #menuButton type="button" class="hamburger" [class.active]="isMenuOpen()" (click)="toggleMenu()" [attr.aria-expanded]="isMenuOpen()" aria-controls="navegacion" [attr.aria-label]="isMenuOpen() ? 'Cerrar menú' : 'Abrir menú'">
       <span></span>
       <span></span>
       <span></span>
-    </div>
-    <ul [class.active]="isMenuOpen()">
-      <li><a [routerLink]="['/']" fragment="sobre-mi" (click)="closeMenu()">Sobre Mí</a></li>
+    </button>
+    <ul id="navegacion" [class.active]="isMenuOpen()">
       <li><a [routerLink]="['/']" fragment="proyectos" (click)="closeMenu()">Proyectos</a></li>
-      <li><a [routerLink]="['/']" fragment="contacto" (click)="closeMenu()">Contacto</a></li>
+      <li><a [routerLink]="['/']" fragment="sobre-mi" (click)="closeMenu()">Sobre mí</a></li>
+      <li><a class="nav-contact" [routerLink]="['/']" fragment="contacto" (click)="closeMenu()">Contacto <span aria-hidden="true">↗</span></a></li>
     </ul>
   </nav>
 </header>
@@ -17,9 +17,9 @@
 <router-outlet></router-outlet>
 
 <footer>
-  <p>© 2026 - {{ sobreMi().nombre }} - Desarrollador Backend Java/Spring Boot</p>
+  <p>© {{ year }} {{ sobreMi().nombre }} <span>· Desarrollo backend</span></p>
   <div class="footer-links">
-    <a href="{{ sobreMi().github }}" target="_blank">GitHub</a>
-    <a href="{{ sobreMi().linkedin }}" target="_blank">LinkedIn</a>
+    <a [href]="sobreMi().github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <a [href]="sobreMi().linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
   </div>
 </footer>

@@ -2,31 +2,30 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 100px;
   min-height: calc(100vh - 150px);
 }
 
 .detalle-section {
-  max-width: 800px;
+  max-width: 980px;
   width: 100%;
-  padding: 4rem clamp(1.5rem, 5vw, 4rem);
-  text-align: center;
+  padding: clamp(1.75rem, 5vw, 4rem) var(--gutter);
 }
 
 .detalle-section h1 {
   font-family: 'Inter', sans-serif;
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(2.25rem, 5.5vw, 4.5rem);
   font-weight: 700;
-  color: #CCD6F6;
-  letter-spacing: -0.03em;
+  color: var(--ink);
+  letter-spacing: -0.06em;
+  line-height: 1.08;
+  margin-top: 0.65rem;
   margin-bottom: 1rem;
-  text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
 }
 
 .detalle-desc {
   font-family: 'Inter', sans-serif;
   font-size: 1.05rem;
-  color: #8892B0;
+  color: var(--muted);
   line-height: 1.7;
   margin-bottom: 1rem;
 }
@@ -34,54 +33,56 @@
 .detalle-section p {
   font-family: 'Inter', sans-serif;
   font-size: 1.1rem;
-  color: #8892B0;
+  color: var(--muted);
   line-height: 1.7;
 }
 
-.back-link {
-  margin-top: 3rem;
+.detalle-section .detalle-label {
+  color: var(--accent);
+  margin-top: 2rem;
+  font: 500 0.875rem/1.5 var(--mono);
 }
 
 .btn-back {
   font-family: 'Inter', sans-serif;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #00D4FF;
+  color: var(--accent);
   background-color: transparent;
   text-decoration: none;
-  padding: 0.8rem 2rem;
-  border: 1px solid #00D4FF;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
   border-radius: 6px;
-  transition: all 0.3s ease;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .btn-back:hover {
-  background-color: #00D4FF;
-  color: #0A0A0A;
-  box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
-  transform: translateY(-2px);
+  border-color: var(--accent);
 }
 
 .visit-link {
-  margin-top: 2rem;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
 }
 
 .btn-visitar {
   font-family: 'Inter', sans-serif;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #0A0A0A;
-  background-color: #00D4FF;
+  color: var(--canvas);
+  background-color: var(--accent);
   text-decoration: none;
-  padding: 0.8rem 2rem;
+  padding: 0.55rem 0.9rem;
   border-radius: 6px;
-  transition: all 0.3s ease;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .btn-visitar:hover {
-  background-color: #00E5FF;
-  box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
-  transform: translateY(-2px);
+  background-color: #e9ffa8;
 }

@@ -1,22 +1,42 @@
-<div class="proyecto-card">
-    <div class="card-header">
-      <h4>{{ data().titulo }}</h4>
+<article class="proyecto-card" [class.destacado]="destacado()">
+  <div class="card-copy">
+    <div class="card-meta">
+      @if (indice(); as numero) {
+        <span class="card-index">0{{ numero }}</span>
+      }
+      @if (destacado()) {
+        <span class="card-label">PROYECTO DESTACADO</span>
+      }
       @if (data().enDesarrollo) {
-        <span class="badge-dev">En desarrollo</span>
+        <span class="card-label">EN DESARROLLO</span>
       }
     </div>
-    <p>{{ data().descripcion }}</p>
+    <h3>{{ data().titulo }}</h3>
+    <p class="card-description">{{ data().descripcion }}</p>
 
-    <div class="tags">
+    <ul class="tags" aria-label="Tecnologías">
         @for (tech of data().tecnologias; track tech.nombre) {
-        <span class="tag" [style.--tag-color]="tech.color">{{ tech.nombre }}</span>
+        <li class="tag">{{ tech.nombre }}</li>
         }
-    </div>
+    </ul>
 
     <div class="card-links">
         @if (data().linkDemo || data().capturas.length) {
-        <a [routerLink]="['/proyecto', data().slug]" class="btn-demo">Ver más</a>
+        <a [routerLink]="['/proyecto', data().slug]" class="btn-demo" [attr.aria-label]="'Ver proyecto: ' + data().titulo">Ver proyecto <span aria-hidden="true">↗</span></a>
         }
-        <a [href]="data().linkGithub" target="_blank" class="btn-github" rel="noopener noreferrer">Ver en GitHub</a>
+        <a [href]="data().linkGithub" target="_blank" class="btn-github" rel="noopener noreferrer" [attr.aria-label]="'GitHub: ' + data().titulo">GitHub <span aria-hidden="true">↗</span></a>
     </div>
-</div>
+  </div>
+  @if (data().capturas[0]; as portada) {
+    <figure class="visual">
+      <div class="visual-frame">
+        @if (portadaFallida()) {
+          <p class="visual-fallback">Imagen no disponible</p>
+        } @else {
+          <img [src]="portada.url" [alt]="portada.descripcion" [loading]="destacado() ? 'eager' : 'lazy'" (error)="portadaFallida.set(true)" />
+        }
+      </div>
+      <figcaption>{{ portada.url.endsWith('.svg') ? 'Maqueta ilustrativa' : 'Captura del proyecto' }}</figcaption>
+    </figure>
+  }
+</article>

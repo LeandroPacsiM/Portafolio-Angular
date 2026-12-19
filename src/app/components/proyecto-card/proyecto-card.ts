@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 export interface Captura {
@@ -27,8 +27,11 @@ export interface Proyecto {
   selector: 'app-proyecto-card',
   imports: [RouterLink],
   templateUrl: './proyecto-card.html',
-  styleUrl: './proyecto-card.css'
+  styleUrl: './project-preview.css'
 })
 export class ProyectoCard {
   data = input.required<Proyecto>();
+  indice = input<number>();
+  destacado = input(false);
+  protected readonly portadaFallida = signal(false);
 }

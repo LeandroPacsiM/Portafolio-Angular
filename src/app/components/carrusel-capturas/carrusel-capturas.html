@@ -2,7 +2,7 @@
   <div class="carrusel-viewport">
     <div class="carrusel-track" [style.transform]="'translateX(-' + activeIndex() * 100 + '%)'">
       @for (captura of capturas(); track captura.url) {
-        <div class="carrusel-slide">
+        <div class="carrusel-slide" [attr.aria-hidden]="$index !== activeIndex() ? 'true' : null">
           @if (capturasNoDisponibles().has(captura.url)) {
             <p class="captura-desc" role="status">Imagen no disponible.</p>
           } @else {
@@ -26,7 +26,7 @@
   @if (total() > 1) {
     <div class="carrusel-dots">
       @for (captura of capturas(); track captura.url; let i = $index) {
-        <button class="dot" [class.active]="i === activeIndex()" (click)="irA(i)" [attr.aria-label]="'Ir a imagen ' + (i + 1)"></button>
+        <button class="dot" [class.active]="i === activeIndex()" (click)="irA(i)" [attr.aria-current]="i === activeIndex() ? 'true' : null" [attr.aria-label]="'Ir a imagen ' + (i + 1)"></button>
       }
     </div>
   }
