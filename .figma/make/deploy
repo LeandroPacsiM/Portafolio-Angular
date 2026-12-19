@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+output=dist/figma-deploy
+# Angular's default on-disk cache is shared with ng serve unless CI is set.
+CI=true pnpm run build --output-path "$output"
+[[ -f "$output/browser/index.html" ]] || {
+  echo "Expected Angular's browser entrypoint at $output/browser/index.html" >&2
+  exit 1
+}
+exec figma make deploy --build-dir "$output/browser"

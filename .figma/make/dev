@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+set -- --host 0.0.0.0 --port "$PORT"
+if [ -n "${FIGMA_PUBLIC_URL:-}" ]; then
+  __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=$(node -p 'new URL(process.argv[1]).hostname' "$FIGMA_PUBLIC_URL")
+  export __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS
+fi
+
+exec node node_modules/@angular/cli/bin/ng.js serve mi-proyecto-angular "$@"
