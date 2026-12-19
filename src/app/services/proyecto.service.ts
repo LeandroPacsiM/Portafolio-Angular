@@ -17,6 +17,7 @@ export class ProyectoService {
       descripcion: 'Proyecto académico de comercio electrónico inspirado en Shopify. Cada tienda administra su catálogo y sus pedidos desde un panel propio y ofrece una vitrina y un checkout con Stripe en modo de prueba.',
       slug: 'shopify-backend',
       linkGithub: 'https://github.com/LeandroPacsiM/shopify-backend',
+      linkVideoDemo: 'https://www.youtube.com/watch?v=KZqf-LsipOE&t=7s',
       tecnologias: [
         { nombre: 'Java', color: '#ED8B00' },
         { nombre: 'Spring Boot', color: '#6DB33F' },

@@ -6,6 +6,10 @@
       <h1>{{ actual.titulo }}</h1>
       <p class="detalle-desc">{{ actual.descripcion }}</p>
 
+      @if (actual.linkVideoDemo; as video) {
+        <a [href]="video" target="_blank" class="btn-visitar" rel="noopener noreferrer">Ver demo en YouTube <span aria-hidden="true">&nbsp;↗</span></a>
+      }
+
       @if (tieneCapturas()) {
         <app-carrusel-capturas [capturas]="actual.capturas" />
       }
@@ -14,7 +18,7 @@
         @if (actual.linkDemo) {
           <a [href]="actual.linkDemo" target="_blank" class="btn-visitar" rel="noopener noreferrer">Visitar proyecto ↗</a>
         }
-        <a [href]="actual.linkGithub" target="_blank" [class]="actual.linkDemo ? 'btn-back' : 'btn-visitar'" rel="noopener noreferrer">
+        <a [href]="actual.linkGithub" target="_blank" [class]="actual.linkDemo || actual.linkVideoDemo ? 'btn-back' : 'btn-visitar'" rel="noopener noreferrer">
           {{ actual.repositoriosAdicionales?.length ? 'App en GitHub' : 'Ver en GitHub' }} ↗
         </a>
         @for (repo of actual.repositoriosAdicionales ?? []; track repo.url) {
