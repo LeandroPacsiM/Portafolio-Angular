@@ -11,6 +11,7 @@ export class CarruselCapturas {
   capturas = input.required<Captura[]>();
 
   protected readonly activeIndex = signal(0);
+  protected readonly capturasNoDisponibles = signal<ReadonlySet<string>>(new Set());
 
   protected readonly total = computed(() => this.capturas().length);
 
@@ -26,5 +27,9 @@ export class CarruselCapturas {
 
   protected irA(index: number) {
     this.activeIndex.set(index);
+  }
+
+  protected registrarError(url: string) {
+    this.capturasNoDisponibles.update(urls => new Set([...urls, url]));
   }
 }

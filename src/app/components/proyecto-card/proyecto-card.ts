@@ -17,6 +17,7 @@ export interface Proyecto {
   slug: string;
   linkGithub: string;
   linkDemo?: string;
+  repositoriosAdicionales?: { nombre: string; url: string }[];
   tecnologias: TechTag[];
   capturas: Captura[];
   enDesarrollo?: boolean;

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f6ebdc"/>
+  <g font-family="system-ui,sans-serif" fill="#2f241b">
+    <text x="50" y="54" font-size="16" font-weight="700" letter-spacing="2">EL CONSTRUCTOR</text>
+    <text x="910" y="54" text-anchor="end" font-size="16" font-weight="700">MAQUETA ILUSTRATIVA</text>
+    <g fill="#fff" stroke="#3c2e22" stroke-width="5"><rect x="159" y="82" width="294" height="410" rx="27"/><rect x="507" y="82" width="294" height="410" rx="27"/></g>
+    <g fill="#f0dfca"><rect x="181" y="163" width="250" height="41" rx="8"/><rect x="181" y="220" width="250" height="82" rx="8"/><rect x="181" y="316" width="250" height="82" rx="8"/><rect x="529" y="219" width="250" height="109" rx="12"/></g>
+    <g font-size="25" font-weight="700"><text x="181" y="144">Catálogo</text><text x="529" y="144">Pedido confirmado</text></g>
+    <g font-size="16"><text x="196" y="189">Buscar productos</text><text x="255" y="253" font-weight="700">Taladro eléctrico</text><text x="255" y="279">S/ 149.90</text><text x="255" y="349" font-weight="700">Martillo de acero</text><text x="255" y="375">S/ 24.90</text><text x="529" y="179">Recoge tu pedido en tienda.</text><text x="654" y="252" text-anchor="middle">Código de recojo</text><text x="654" y="361" text-anchor="middle">Muestra este código al personal.</text></g>
+    <g fill="#91491f"><path d="M193 244h34l13 6v9h-18l-6 20h-13l3-20h-13Z"/><path d="M194 338h42v11h-14l-13 29h-9l9-29h-15Z"/></g>
+    <text x="654" y="299" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="5">A7K4M2</text>
+    <g fill="#7c381c"><rect x="181" y="422" width="250" height="45" rx="9"/><rect x="529" y="422" width="250" height="45" rx="9"/></g>
+    <g fill="#fff" text-anchor="middle" font-size="17" font-weight="700"><text x="306" y="451">Ver carrito</text><text x="654" y="451">Mis pedidos</text></g>
+  </g>
+</svg>

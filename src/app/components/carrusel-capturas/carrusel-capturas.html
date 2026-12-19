@@ -3,7 +3,11 @@
     <div class="carrusel-track" [style.transform]="'translateX(-' + activeIndex() * 100 + '%)'">
       @for (captura of capturas(); track captura.url) {
         <div class="carrusel-slide">
-          <img [src]="captura.url" [alt]="captura.descripcion" class="carrusel-img" loading="lazy" />
+          @if (capturasNoDisponibles().has(captura.url)) {
+            <p class="captura-desc" role="status">Imagen no disponible.</p>
+          } @else {
+            <img [src]="captura.url" [alt]="captura.descripcion" class="carrusel-img" loading="lazy" (error)="registrarError(captura.url)" />
+          }
           <p class="captura-desc">{{ captura.descripcion }}</p>
         </div>
       }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f6ebdc"/>
+  <g font-family="system-ui,sans-serif" fill="#2f241b">
+    <text x="50" y="54" font-size="16" font-weight="700" letter-spacing="2">EL CONSTRUCTOR</text>
+    <text x="910" y="54" text-anchor="end" font-size="16" font-weight="700">MAQUETA ILUSTRATIVA</text>
+    <g fill="#fff" stroke="#3c2e22" stroke-width="5"><rect x="159" y="82" width="294" height="410" rx="27"/><rect x="507" y="82" width="294" height="410" rx="27"/></g>
+    <g font-size="25" font-weight="700"><text x="181" y="144">Caja</text><text x="529" y="144">Recojos</text></g>
+    <g font-size="16"><text x="181" y="177">Venta de mostrador</text><text x="529" y="177">Pedidos pendientes</text></g>
+    <g fill="#f0dfca"><rect x="181" y="200" width="250" height="111" rx="10"/><rect x="529" y="200" width="250" height="111" rx="10"/></g>
+    <g font-size="17" font-weight="700"><text x="199" y="231">Ticket de venta</text><text x="547" y="231">Pedido #104</text></g>
+    <g font-size="15"><text x="199" y="264">2 × cemento</text><text x="414" y="264" text-anchor="end">S/ 56.00</text><text x="199" y="290">1 × tubo PVC</text><text x="414" y="290" text-anchor="end">S/ 12.00</text><text x="547" y="264">Pedido en línea · 3 productos</text><text x="547" y="290">Pendiente de entrega</text></g>
+    <text x="181" y="366" font-size="21" font-weight="700">Total: S/ 68.00</text>
+    <rect x="529" y="337" width="250" height="47" rx="8" fill="#fff" stroke="#a68166"/>
+    <text x="546" y="367" font-size="16">Código de recojo</text>
+    <g fill="#7c381c"><rect x="181" y="422" width="250" height="45" rx="9"/><rect x="529" y="422" width="250" height="45" rx="9"/></g>
+    <g fill="#fff" text-anchor="middle" font-size="17" font-weight="700"><text x="306" y="451">Registrar venta</text><text x="654" y="451">Confirmar entrega</text></g>
+  </g>
+</svg>

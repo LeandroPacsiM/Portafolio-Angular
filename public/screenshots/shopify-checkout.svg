@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#e9f2ed"/>
+  <g font-family="system-ui,sans-serif" fill="#172b23">
+    <text x="50" y="54" font-size="16" font-weight="700" letter-spacing="2">SHOPIFY BACKEND</text>
+    <text x="910" y="54" text-anchor="end" font-size="16" font-weight="700">MAQUETA ILUSTRATIVA</text>
+    <rect x="50" y="80" width="860" height="410" rx="22" fill="#fff"/>
+    <path d="M556 80h332a22 22 0 0 1 22 22v366a22 22 0 0 1-22 22H556Z" fill="#dcebe1"/>
+    <text x="86" y="137" font-size="18" font-weight="700">TIENDA ROBLE</text>
+    <text x="86" y="186" font-size="32" font-weight="700">Finalizar compra</text>
+    <text x="86" y="228" font-size="19" font-weight="700">Contacto y envío</text>
+    <g fill="#f7faf8" stroke="#a9bcb0"><rect x="86" y="247" width="431" height="47" rx="8"/><rect x="86" y="307" width="431" height="47" rx="8"/></g>
+    <g font-size="17"><text x="104" y="277">Correo electrónico</text><text x="104" y="337">Dirección de envío</text></g>
+    <rect x="86" y="387" width="431" height="54" rx="9" fill="#15382b"/>
+    <text x="302" y="421" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Continuar al pago de prueba</text>
+    <text x="590" y="147" font-size="25" font-weight="700">Resumen del pedido</text>
+    <rect x="590" y="176" width="68" height="68" rx="12" fill="#fff"/>
+    <path d="M608 210l6-15h20l6 15Zm16 1v13m-11 3h22" fill="#b68757" stroke="#835437" stroke-width="3" stroke-linejoin="round"/>
+    <g font-size="17"><text x="673" y="205">Lámpara de escritorio</text><text x="673" y="231">Cantidad: 1</text><text x="590" y="288">Subtotal</text><text x="876" y="288" text-anchor="end">S/ 89.00</text><text x="590" y="320">Envío</text><text x="876" y="320" text-anchor="end">S/ 10.00</text></g>
+    <path d="M590 346h286" stroke="#abc1b2"/>
+    <text x="590" y="383" font-size="24" font-weight="700">Total</text><text x="876" y="383" text-anchor="end" font-size="24" font-weight="700">S/ 99.00</text>
+  </g>
+</svg>

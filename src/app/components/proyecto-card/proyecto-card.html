@@ -14,9 +14,9 @@
     </div>
 
     <div class="card-links">
-        @if (data().linkDemo) {
+        @if (data().linkDemo || data().capturas.length) {
         <a [routerLink]="['/proyecto', data().slug]" class="btn-demo">Ver más</a>
         }
-        <a [href]="data().linkGithub" target="_blank" class="btn-github">Ver en GitHub</a>
+        <a [href]="data().linkGithub" target="_blank" class="btn-github" rel="noopener noreferrer">Ver en GitHub</a>
     </div>
 </div>

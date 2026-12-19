@@ -41,22 +41,43 @@ export class ProyectoService {
       ]
     },
     {
-      enDesarrollo: true,
-      titulo: 'Sistema de Ventas',
-      descripcion: 'API REST segura para gestión de inventario y facturación. Autenticación dual (tradicional con BCrypt + OAuth2 con Google) y control de acceso por roles.',
-      slug: 'sistema-ventas',
-      linkGithub: 'https://github.com/LeandroPacsiM/Sistema-de-Ventas',
+      titulo: 'Shopify Backend · Plataforma multitienda',
+      descripcion: 'Proyecto académico de comercio electrónico inspirado en Shopify. Cada tienda administra su catálogo y sus pedidos desde un panel propio y ofrece una vitrina y un checkout con Stripe en modo de prueba.',
+      slug: 'shopify-backend',
+      linkGithub: 'https://github.com/LeandroPacsiM/shopify-backend',
       tecnologias: [
         { nombre: 'Java', color: '#ED8B00' },
-        { nombre: 'OAuth2', color: '#EB5424' },
-        { nombre: 'PostgreSQL', color: '#336791' },
         { nombre: 'Spring Boot', color: '#6DB33F' },
-        { nombre: 'Spring Security', color: '#6DB33F' }
+        { nombre: 'Spring Security', color: '#6DB33F' },
+        { nombre: 'React', color: '#61DBFB' },
+        { nombre: 'Vite', color: '#A78BFA' },
+        { nombre: 'PostgreSQL', color: '#336791' },
+        { nombre: 'Stripe', color: '#635BFF' }
       ],
       capturas: [
-        { url: this.img('/screenshots/Imagen1.png'), descripcion: 'Pantalla principal de la plataforma con el listado de expediciones disponibles' },
-        { url: this.img('/screenshots/Imagen2.png'), descripcion: 'Vista del dashboard de administración con métricas y reservas activas' },
-        { url: this.img('/screenshots/Imagen3.png'), descripcion: 'Detalle del código fuente mostrando la arquitectura del backen y los controladores REST' }
+        { url: this.img('/screenshots/shopify-panel.svg'), descripcion: 'Maqueta del panel donde cada tienda gestiona su catálogo y sus pedidos.' },
+        { url: this.img('/screenshots/shopify-checkout.svg'), descripcion: 'Maqueta del checkout con un resumen del pedido y pagos en modo de prueba.' }
+      ]
+    },
+    {
+      titulo: 'El Constructor · App móvil y API',
+      descripcion: 'App para una ferretería que permite consultar el catálogo, comprar y recoger pedidos con un código. La misma API conecta la caja y los recojos del personal con la gestión de productos y los reportes del administrador.',
+      slug: 'el-constructor',
+      linkGithub: 'https://github.com/LeandroPacsiM/constructor-app',
+      repositoriosAdicionales: [
+        { nombre: 'API en GitHub', url: 'https://github.com/LeandroPacsiM/el-constructor-api' }
+      ],
+      tecnologias: [
+        { nombre: 'React Native', color: '#61DBFB' },
+        { nombre: 'Expo', color: '#AAAAAA' },
+        { nombre: 'Java', color: '#ED8B00' },
+        { nombre: 'Spring Boot', color: '#6DB33F' },
+        { nombre: 'PostgreSQL', color: '#336791' },
+        { nombre: 'Flyway', color: '#FB7185' }
+      ],
+      capturas: [
+        { url: this.img('/screenshots/constructor-catalogo.svg'), descripcion: 'Maqueta del catálogo y de la confirmación de un pedido con su código de recojo.' },
+        { url: this.img('/screenshots/constructor-staff.svg'), descripcion: 'Maqueta de las vistas de caja y recojos que utiliza el personal de tienda.' }
       ]
     }
   ]);

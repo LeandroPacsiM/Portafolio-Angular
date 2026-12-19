@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#e9f2ed"/>
+  <g font-family="system-ui,sans-serif" fill="#172b23">
+    <text x="50" y="54" font-size="16" font-weight="700" letter-spacing="2">SHOPIFY BACKEND</text>
+    <text x="910" y="54" text-anchor="end" font-size="16" font-weight="700">MAQUETA ILUSTRATIVA</text>
+    <rect x="50" y="80" width="860" height="410" rx="22" fill="#fff"/>
+    <path d="M72 80h180v410H72a22 22 0 0 1-22-22V102a22 22 0 0 1 22-22Z" fill="#15382b"/>
+    <g fill="#fff" font-size="18"><text x="76" y="132" font-weight="700">Tienda Roble</text><text x="76" y="188">Resumen</text><text x="76" y="234">Productos</text><text x="76" y="280">Pedidos</text><text x="76" y="326">Suscripción</text></g>
+    <text x="280" y="139" font-size="31" font-weight="700">Panel de la tienda</text>
+    <g fill="#edf5ef"><rect x="280" y="166" width="186" height="90" rx="12"/><rect x="483" y="166" width="186" height="90" rx="12"/><rect x="686" y="166" width="186" height="90" rx="12"/></g>
+    <g font-size="16"><text x="300" y="198">Productos</text><text x="503" y="198">Pedidos recientes</text><text x="706" y="198">Suscripción</text></g>
+    <g font-size="24" font-weight="700"><text x="300" y="234">12</text><text x="503" y="234">3</text><text x="706" y="234">Activa</text></g>
+    <text x="280" y="308" font-size="22" font-weight="700">Pedidos recientes</text>
+    <path d="M280 328h592m-592 55h592m-592 55h592" stroke="#d9e5de"/>
+    <g font-size="18"><text x="284" y="362">#1042</text><text x="423" y="362">Lámpara de escritorio</text><text x="754" y="362">Pagado</text><text x="284" y="417">#1041</text><text x="423" y="417">Organizador de madera</text><text x="754" y="417">Pendiente</text></g>
+  </g>
+</svg>

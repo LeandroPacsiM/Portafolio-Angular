@@ -12,6 +12,17 @@
         <div class="visit-link">
           <a [href]="proyecto()!.linkDemo" target="_blank" class="btn-visitar" rel="noopener noreferrer">Visitar proyecto →</a>
         </div>
+      } @else {
+        <div class="visit-link">
+          <a [href]="proyecto()!.linkGithub" target="_blank" class="btn-visitar" rel="noopener noreferrer">
+            {{ proyecto()?.repositoriosAdicionales?.length ? 'App en GitHub' : 'Ver en GitHub' }}
+          </a>
+        </div>
+      }
+      @for (repo of proyecto()?.repositoriosAdicionales ?? []; track repo.url) {
+        <div class="visit-link">
+          <a [href]="repo.url" target="_blank" class="btn-back" rel="noopener noreferrer">{{ repo.nombre }}</a>
+        </div>
       }
     } @else {
       <h1>Proyecto no encontrado</h1>
