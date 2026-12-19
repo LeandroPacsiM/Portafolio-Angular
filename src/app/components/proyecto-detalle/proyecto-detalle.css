@@ -84,5 +84,5 @@
 }
 
 .btn-visitar:hover {
-  background-color: #e9ffa8;
+  background-color: var(--accent-hover);
 }

@@ -2,12 +2,15 @@
 
 :root {
   color-scheme: dark;
-  --canvas: #111210;
-  --surface: #191b17;
-  --line: #373b32;
-  --ink: #f3f3e9;
-  --muted: #b4b8ac;
-  --accent: #dcfa79;
+  --canvas: #0a0a0a;
+  --surface: #1a1a2e;
+  --ink: #ccd6f6;
+  --muted: #8892b0;
+  --accent: #00d4ff;
+  --accent-hover: #00e5ff;
+  --line: color-mix(in srgb, var(--accent) 20%, var(--canvas));
+  --accent-line: color-mix(in srgb, var(--accent) 55%, var(--canvas));
+  --accent-surface: color-mix(in srgb, var(--accent) 8%, var(--canvas));
   --mono: 'DM Mono', ui-monospace, monospace;
   --gutter: clamp(1.25rem, 5vw, 4rem);
   --page: 1240px;
