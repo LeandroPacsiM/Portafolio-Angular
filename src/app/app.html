@@ -2,30 +2,28 @@
   <nav aria-label="Navegación principal" (keydown.escape)="isMenuOpen() && closeMenu(menuButton)">
     <a class="logo" [routerLink]="['/']" (click)="closeMenu()">
       <span class="logo-mark" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3 6v12h6m3 0V6h4a3.5 3.5 0 0 1 0 7h-4"/><circle cx="20.5" cy="18" r="1.2" fill="currentColor" stroke="none"/>
-        </svg>
+        <svg lucideCodeXml [size]="22"></svg>
       </span>
       {{ sobreMi().nombre }}
     </a>
     <button type="button" class="theme-button" [attr.aria-label]="isDark() ? 'Activar modo claro' : 'Activar modo oscuro'" [title]="isDark() ? 'Activar modo claro' : 'Activar modo oscuro'" (click)="toggleTheme()">
-      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-        @if (isDark()) {
-          <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/>
-        } @else {
-          <path d="M20.8 15.1A9 9 0 0 1 8.9 3.2 9 9 0 1 0 20.8 15.1Z"/>
-        }
-      </svg>
+      @if (isDark()) {
+        <svg lucideSun [size]="20" aria-hidden="true"></svg>
+      } @else {
+        <svg lucideMoon [size]="20" aria-hidden="true"></svg>
+      }
     </button>
-    <button #menuButton type="button" class="hamburger" [class.active]="isMenuOpen()" (click)="toggleMenu()" [attr.aria-expanded]="isMenuOpen()" aria-controls="navegacion" [attr.aria-label]="isMenuOpen() ? 'Cerrar menú' : 'Abrir menú'">
-      <span></span>
-      <span></span>
-      <span></span>
+    <button #menuButton type="button" class="hamburger" (click)="toggleMenu()" [attr.aria-expanded]="isMenuOpen()" aria-controls="navegacion" [attr.aria-label]="isMenuOpen() ? 'Cerrar menú' : 'Abrir menú'">
+      @if (isMenuOpen()) {
+        <svg lucideX [size]="20" aria-hidden="true"></svg>
+      } @else {
+        <svg lucideMenu [size]="20" aria-hidden="true"></svg>
+      }
     </button>
     <ul id="navegacion" [class.active]="isMenuOpen()">
       <li><a [routerLink]="['/']" fragment="proyectos" (click)="closeMenu()">Proyectos</a></li>
       <li><a [routerLink]="['/']" fragment="sobre-mi" (click)="closeMenu()">Sobre mí</a></li>
-      <li><a class="nav-contact" [routerLink]="['/']" fragment="contacto" (click)="closeMenu()">Contacto <span aria-hidden="true">↗</span></a></li>
+      <li><a class="nav-contact" [routerLink]="['/']" fragment="contacto" (click)="closeMenu()">Contacto <svg lucideArrowUpRight [size]="16" aria-hidden="true"></svg></a></li>
     </ul>
   </nav>
 </header>
@@ -35,8 +33,8 @@
 <footer>
   <p>© {{ year }} {{ sobreMi().nombre }} <span>· Desarrollo backend</span></p>
   <div class="footer-links">
-    <a [href]="sobreMi().github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    <a [href]="sobreMi().linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    <a [href]="sobreMi().github" target="_blank" rel="noopener noreferrer">GitHub <svg lucideArrowUpRight [size]="15" aria-hidden="true"></svg></a>
+    <a [href]="sobreMi().linkedin" target="_blank" rel="noopener noreferrer">LinkedIn <svg lucideArrowUpRight [size]="15" aria-hidden="true"></svg></a>
     <button type="button" class="theme-reset" [attr.aria-pressed]="theme() === 'system'" (click)="chooseTheme('system')">Tema del sistema</button>
   </div>
 </footer>

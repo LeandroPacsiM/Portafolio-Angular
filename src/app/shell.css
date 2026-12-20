@@ -23,7 +23,7 @@ nav a:hover, footer a:hover { color: var(--accent); }
 .logo { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .logo-mark { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--accent-line); border-radius: 8px; color: var(--accent); background: var(--accent-surface); }
 .nav-contact { padding-inline: 0.85rem; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); }
-.nav-contact span { color: var(--accent); }
+.nav-contact svg { color: var(--accent); }
 .theme-button { display: grid; place-items: center; flex: 0 0 44px; height: 44px; margin-inline-start: auto; border: 1px solid var(--accent-line); border-radius: 50%; background: var(--surface); color: var(--accent); cursor: pointer; }
 .theme-button:hover { background: var(--accent-surface); border-color: var(--accent); }
 .footer-links { flex-wrap: wrap; }
@@ -34,11 +34,8 @@ footer { border-top: 1px solid var(--line); padding-block: 1.25rem; font-size: 0
 
 @media (max-width: 620px) {
   nav { min-height: 64px; gap: 0.5rem; }
-  .hamburger { display: grid; place-content: center; gap: 4px; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); cursor: pointer; }
-  .hamburger span { display: block; width: 18px; height: 2px; background: var(--ink); }
-  .hamburger.active span:nth-child(2) { visibility: hidden; }
-  .hamburger.active span:first-child { transform: translateY(6px) rotate(45deg); }
-  .hamburger.active span:last-child { transform: translateY(-6px) rotate(-45deg); }
+  .hamburger { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; }
+  .hamburger:hover { color: var(--accent); }
   nav ul { display: none; position: absolute; top: 100%; inset-inline: var(--gutter); padding: 0.75rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
   nav ul.active { display: grid; gap: 0.25rem; }
   nav ul a { width: 100%; padding-inline: 0.85rem; }

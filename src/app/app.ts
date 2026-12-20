@@ -1,13 +1,14 @@
 import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import { RouterOutlet, RouterLink } from '@angular/router';
+import { LucideArrowUpRight, LucideCodeXml, LucideMenu, LucideMoon, LucideSun, LucideX } from '@lucide/angular';
 
 type ThemePreference = 'system' | 'light' | 'dark';
 const themeKey = 'portfolio-theme';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink],
+  imports: [RouterOutlet, RouterLink, LucideArrowUpRight, LucideCodeXml, LucideMenu, LucideMoon, LucideSun, LucideX],
   templateUrl: './app.html',
   styleUrl: './shell.css'
 })
