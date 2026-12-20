@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import { RouterOutlet, RouterLink } from '@angular/router';
 
@@ -15,36 +15,29 @@ const themeKey = 'portfolio-theme';
 
 export class App {
   private readonly document = inject(DOCUMENT);
+  private readonly systemTheme = this.document.defaultView?.matchMedia?.('(prefers-color-scheme: dark)');
+  private readonly systemIsDark = signal(this.systemTheme?.matches ?? false);
   protected readonly isMenuOpen = signal(false);
-  protected readonly isThemeOpen = signal(false);
   protected readonly theme = signal<ThemePreference>(this.initialTheme());
-  protected readonly themes: ReadonlyArray<{ value: ThemePreference; label: string }> = [
-    { value: 'system', label: 'Sistema' },
-    { value: 'light', label: 'Claro' },
-    { value: 'dark', label: 'Oscuro' },
-  ];
+  protected readonly isDark = computed(() => this.theme() === 'system' ? this.systemIsDark() : this.theme() === 'dark');
   protected readonly year = new Date().getFullYear();
+
+  constructor() {
+    const onSystemChange = (event: MediaQueryListEvent) => this.systemIsDark.set(event.matches);
+    this.systemTheme?.addEventListener('change', onSystemChange);
+    inject(DestroyRef).onDestroy(() => this.systemTheme?.removeEventListener('change', onSystemChange));
+  }
 
   private initialTheme(): ThemePreference {
     const theme = this.document.documentElement.dataset['theme'];
     return theme === 'light' || theme === 'dark' ? theme : 'system';
   }
 
-  protected toggleThemeOptions() {
-    this.closeMenu();
-    this.isThemeOpen.update(open => !open);
+  protected toggleTheme() {
+    this.chooseTheme(this.isDark() ? 'light' : 'dark');
   }
 
-  protected closeThemeOptions(trigger?: HTMLButtonElement) {
-    this.isThemeOpen.set(false);
-    trigger?.focus();
-  }
-
-  protected onThemeFocusOut(event: FocusEvent, container: HTMLElement) {
-    if (!container.contains(event.relatedTarget as Node | null)) this.closeThemeOptions();
-  }
-
-  protected chooseTheme(theme: ThemePreference, trigger: HTMLButtonElement) {
+  protected chooseTheme(theme: ThemePreference) {
     this.theme.set(theme);
     const root = this.document.documentElement;
     if (theme === 'system') root.removeAttribute('data-theme');
@@ -57,11 +50,9 @@ export class App {
     } catch {
       // The selected theme still applies for this page.
     }
-    this.closeThemeOptions(trigger);
   }
 
   toggleMenu() {
-    this.closeThemeOptions();
     this.isMenuOpen.update(v => !v);
   }
 
