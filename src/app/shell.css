@@ -24,11 +24,18 @@ nav a:hover, footer a:hover { color: var(--accent); }
 .logo-mark { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 8px; color: var(--accent); font: 500 0.95rem var(--mono); }
 .nav-contact { padding-inline: 0.85rem; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); }
 .nav-contact span { color: var(--accent); }
+.theme-picker { position: relative; margin-inline-start: auto; flex: none; }
+.theme-picker button { font: inherit; font-size: 0.875rem; min-height: 44px; cursor: pointer; }
+.theme-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-width: 44px; padding-inline: 0.65rem; border: 1px solid var(--accent-line); border-radius: 6px; background: var(--surface); color: var(--accent); }
+.theme-options { position: absolute; z-index: 2; inset-inline-end: 0; top: calc(100% + 0.5rem); min-width: 134px; padding: 0.35rem; border: 1px solid var(--accent-line); border-radius: 8px; background: var(--surface); }
+.theme-options button { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; width: 100%; padding-inline: 0.7rem; border: 0; border-radius: 4px; color: var(--ink); background: transparent; }
+.theme-options button:hover, .theme-options button[aria-pressed='true'] { background: var(--accent-surface); color: var(--accent); }
 .hamburger { display: none; }
 footer { border-top: 1px solid var(--line); padding-block: 1.25rem; font-size: 0.875rem; color: var(--muted); flex-wrap: wrap; }
 
 @media (max-width: 620px) {
-  nav { min-height: 64px; }
+  nav { min-height: 64px; gap: 0.5rem; }
+  .theme-label { display: none; }
   .hamburger { display: grid; place-content: center; gap: 4px; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); cursor: pointer; }
   .hamburger span { display: block; width: 18px; height: 2px; background: var(--ink); }
   .hamburger.active span:nth-child(2) { visibility: hidden; }

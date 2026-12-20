@@ -1,13 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
-  color-scheme: dark;
-  --canvas: #0a0a0a;
-  --surface: #1a1a2e;
-  --ink: #ccd6f6;
-  --muted: #8892b0;
-  --accent: #00d4ff;
-  --accent-hover: #00e5ff;
+  color-scheme: light dark;
+  --canvas: light-dark(#f3f7fb, #0a0a0a);
+  --surface: light-dark(#ffffff, #1a1a2e);
+  --ink: light-dark(#14263c, #ccd6f6);
+  --muted: light-dark(#465970, #8892b0);
+  --accent: light-dark(#00647d, #00d4ff);
+  --accent-hover: light-dark(#004e63, #00e5ff);
+  --on-accent: light-dark(#ffffff, #0a0a0a);
   --line: color-mix(in srgb, var(--accent) 20%, var(--canvas));
   --accent-line: color-mix(in srgb, var(--accent) 55%, var(--canvas));
   --accent-surface: color-mix(in srgb, var(--accent) 8%, var(--canvas));
@@ -15,6 +16,9 @@
   --gutter: clamp(1.25rem, 5vw, 4rem);
   --page: 1240px;
 }
+
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -31,4 +35,4 @@ html, body {
 }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-::selection { background: var(--accent); color: var(--canvas); }
+::selection { background: var(--accent); color: var(--on-accent); }

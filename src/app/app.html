@@ -1,6 +1,20 @@
 <header>
   <nav aria-label="Navegación principal" (keydown.escape)="isMenuOpen() && closeMenu(menuButton)">
     <a class="logo" [routerLink]="['/']" (click)="closeMenu()"><span class="logo-mark" aria-hidden="true">LP.</span> {{ sobreMi().nombre }}</a>
+    <div #themePicker class="theme-picker" (focusout)="onThemeFocusOut($event, themePicker)" (keydown.escape)="isThemeOpen() && closeThemeOptions(themeButton)">
+      <button #themeButton type="button" class="theme-button" aria-label="Tema de color" aria-controls="opciones-tema" [attr.aria-expanded]="isThemeOpen()" (click)="toggleThemeOptions()">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path fill="currentColor" stroke="none" d="M12 3a9 9 0 0 1 0 18z"/></svg>
+        <span class="theme-label">Tema</span>
+      </button>
+      <div id="opciones-tema" class="theme-options" [hidden]="!isThemeOpen()" role="group" aria-label="Preferencia de color">
+        @for (option of themes; track option.value) {
+          <button type="button" [attr.aria-pressed]="theme() === option.value" (click)="chooseTheme(option.value, themeButton)">
+            {{ option.label }}
+            @if (theme() === option.value) { <span aria-hidden="true">✓</span> }
+          </button>
+        }
+      </div>
+    </div>
     <button #menuButton type="button" class="hamburger" [class.active]="isMenuOpen()" (click)="toggleMenu()" [attr.aria-expanded]="isMenuOpen()" aria-controls="navegacion" [attr.aria-label]="isMenuOpen() ? 'Cerrar menú' : 'Abrir menú'">
       <span></span>
       <span></span>

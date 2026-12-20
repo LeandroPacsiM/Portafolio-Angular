@@ -3,7 +3,7 @@
 .card-copy { display: flex; flex-direction: column; flex: 1; padding: clamp(1.25rem, 3vw, 2rem); min-width: 0; }
 .card-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 0.75rem; font: 500 0.75rem var(--mono); }
 .card-index { color: var(--muted); }
-.card-label { background: var(--accent); color: var(--canvas); border-radius: 4px; padding: 0.25rem 0.5rem; letter-spacing: 0.04em; }
+.card-label { background: var(--accent); color: var(--on-accent); border-radius: 4px; padding: 0.25rem 0.5rem; letter-spacing: 0.04em; }
 h3 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; font-weight: 700; letter-spacing: -0.045em; text-wrap: balance; }
 .card-description { margin-block: 0.75rem 1rem; color: var(--muted); font-size: 0.95rem; }
 .tags { display: flex; flex-wrap: wrap; list-style: none; gap: 0.4rem; margin-bottom: 1.1rem; }
@@ -11,7 +11,7 @@ h3 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; font-weight: 700; 
 .card-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: auto; }
 .card-links a { min-height: 44px; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.75rem; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.875rem; }
 .btn-demo { color: var(--accent); border: 1px solid var(--accent-line); }
-.btn-demo:hover, .destacado .btn-demo:hover { background: var(--accent-hover); color: var(--canvas); }
+.btn-demo:hover, .destacado .btn-demo:hover { background: var(--accent-hover); color: var(--on-accent); }
 .btn-github { color: var(--muted); }
 .btn-github:hover { color: var(--accent); }
 .visual { margin: 0 clamp(1.25rem, 3vw, 2rem) 1rem; min-width: 0; }
@@ -21,7 +21,7 @@ h3 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; font-weight: 700; 
 .visual figcaption { color: var(--muted); font: 400 0.875rem var(--mono); margin-top: 0.5rem; }
 .destacado { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: stretch; border-color: var(--accent-line); }
 .destacado h3 { font-size: clamp(1.8rem, 3.8vw, 2.8rem); }
-.destacado .btn-demo { color: var(--canvas); background: var(--accent); border-color: var(--accent); }
+.destacado .btn-demo { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
 .destacado .visual { display: flex; flex-direction: column; justify-content: center; margin: 0; padding: clamp(1.25rem, 3vw, 2rem); border-left: 1px solid var(--line); background: var(--accent-surface); border-radius: 0 11px 11px 0; }
 @media (max-width: 760px) {
   .destacado { grid-template-columns: minmax(0, 1fr); }

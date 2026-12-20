@@ -28,7 +28,7 @@
   display: block;
   object-fit: contain;
   max-height: 500px;
-  background-color: #111;
+  background-color: var(--canvas);
 }
 
 .captura-desc {
@@ -60,7 +60,7 @@
 }
 
 .carrusel-btn:hover {
-  color: var(--canvas);
+  color: var(--on-accent);
   background-color: var(--accent);
 }
 

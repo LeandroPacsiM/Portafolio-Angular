@@ -73,7 +73,7 @@
   font-family: 'Inter', sans-serif;
   font-size: 0.95rem;
   font-weight: 600;
-  color: var(--canvas);
+  color: var(--on-accent);
   background-color: var(--accent);
   text-decoration: none;
   padding: 0.55rem 0.9rem;
